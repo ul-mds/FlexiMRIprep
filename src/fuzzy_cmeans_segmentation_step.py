@@ -54,7 +54,7 @@ def betbyfcmeans(input_path, output_path, max_iterat=100,number_clusters=3):
     for i in range(fcm.n_clusters):
         membership_map = memberships_reshaped[..., i]
         membership_img = nib.Nifti1Image(membership_map, mri_brain.affine)
-        nib.save(membership_img, output_path+'/'+ file_name+f'rfcm-mem-cluster{i + 1}.nii.gz')
+        nib.save(membership_img, output_path+'/'+ file_name+f'fcm-mem-cluster{i + 1}.nii.gz')
 
     cluster_indices = np.argmax(memberships, axis=1)
     cluster_assignments = np.zeros(MRI_brain_flat.size)
@@ -62,7 +62,7 @@ def betbyfcmeans(input_path, output_path, max_iterat=100,number_clusters=3):
                                              non_zero_mask] + 1  # Adding 1 to shift values from (0,1,2) to (1,2,3)
     cluster_assignments_reshaped = cluster_assignments.reshape(MRI_brain.shape)
     cluster_assignments_img = nib.Nifti1Image(cluster_assignments_reshaped, mri_brain.affine)
-    nib.save(cluster_assignments_img, output_path+'/'+ file_name+ 'rfcm-cluster-assignments.nii.gz')
+    nib.save(cluster_assignments_img, output_path+'/'+ file_name+ 'fcm-cluster-assignments.nii.gz')
     return
 
 
