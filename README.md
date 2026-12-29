@@ -178,10 +178,10 @@ data/
     │   └── .../
     └── fuzzy_cmeans_segmentation_finish
         ├── 3D_FLAIR_xxxxxxxxxx_xxxxxxxxx_xxxxxxxxxxxxxx_xxxxxx
-        │   ├── FLAIRrfcm-cluster-assignments.nii.gz
-        │   ├── FLAIRrfcm-mem-cluster1.nii.gz
-        │   ├── FLAIRrfcm-mem-cluster2.nii.gz
-        │   └── FLAIRrfcm-mem-cluster3.nii.gz
+        │   ├── FLAIRfcm-cluster-assignments.nii.gz
+        │   ├── FLAIRfcm-mem-cluster1.nii.gz
+        │   ├── FLAIRfcm-mem-cluster2.nii.gz
+        │   └── FLAIRfcm-mem-cluster3.nii.gz
         └── .../
 logs
  └── pipeline_20XXXXXX_XXXXXX.log
